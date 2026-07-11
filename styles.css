@@ -1,0 +1,1505 @@
+/* Base Styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #FDFBF7; /* Cozy Cream background */
+    color: #4A3525; /* Dark Coffee Brown text for readability */
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* Header Styling */
+.site-header {
+    background-color: #4A3525; /* Deep rich brown */
+    color: #F5EBE6; /* Soft cream text */
+    text-align: center;
+    padding: 2rem 1rem;
+}
+
+.site-header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+    font-family: 'Georgia', serif; /* Gives the cafe name a classic elegant look */
+}
+
+.site-header p {
+    margin: 0.5rem 0 0 0;
+    font-style: italic;
+    letter-spacing: 2px;
+}
+
+/* Navigation Bar */
+.main-navigation {
+    background-color: #6F4E37; /* Medium warm brown */
+    padding: 0.5rem;
+}
+
+.main-navigation ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center; /* Centers your menu links */
+}
+
+.main-navigation li {
+    margin: 0 1.5rem;
+}
+
+.main-navigation a {
+    color: #FDFBF7; /* Cream text */
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+/* Changes link color to a lighter cream when hovered over */
+.main-navigation a:hover {
+    color: #E6D5C3; 
+}
+
+/* Main Content Container */
+.content-container {
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background-color: #FFFFFF; /* Pure white or lighter cream card effect */
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05); /* Soft shadow */
+}
+
+/* Footer Styling */
+.site-footer {
+    background-color: #4A3525;
+    color: #F5EBE6;
+    text-align: center;
+    padding: 1rem;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
+
+.site-footer a {
+    color: #E6D5C3;
+    text-decoration: underline;
+}
+.cafe-logo {
+    max-height: 120px; /* This keeps your logo from looking way too huge */
+    width: auto; /* This keeps the logo proportions perfect so it doesn't stretch */
+    margin-bottom: 10px; /* This adds a nice little gap between the logo and your text */
+}
+/* ==========================================================================
+   Home Page Wireframe Layout Styles
+   ========================================================================== */
+
+/* Layout Wrapper */
+.home-layout {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+/* 1. Hero Section showcase Box */
+.hero-showcase {
+    background-color: #6F4E37; /* Fallback brown if image isn't loaded yet */
+    /* Adjust 'home-page-hero-image.png' to match your actual coffee shop background image name later */
+    background-image: linear-gradient(rgba(74, 53, 37, 0.6), rgba(74, 53, 37, 0.6)), url('home-page-hero-image.png'); 
+    background-size: cover;
+    background-position: center;
+    min-height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #FDFBF7;
+    padding: 2rem;
+}
+
+.hero-overlay h2 {
+    font-size: 2.8rem;
+    margin-bottom: 1rem;
+    font-family: 'Georgia', serif;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+}
+
+.hero-overlay p {
+    font-size: 1.3rem;
+    max-width: 600px;
+    margin: 0 auto;
+    text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.7);
+}
+
+/* 2. Welcome Section Box */
+.welcome-section {
+    background-color: #FDFBF7; /* Cozy Cream background */
+    text-align: center;
+    padding: 4rem 2rem;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.welcome-section h2 {
+    color: #4A3525;
+    font-size: 2.2rem;
+    margin-bottom: 1.5rem;
+    font-family: 'Georgia', serif;
+}
+
+.welcome-section p {
+    font-size: 1.1rem;
+    color: #5C4033;
+    line-height: 1.8;
+}
+
+/* 3. Featured Products Box */
+.featured-section {
+    background-color: #F5EBE6; /* Slightly darker cream tint for contrast */
+    padding: 4rem 2rem;
+    text-align: center;
+}
+
+.featured-section h2 {
+    color: #4A3525;
+    margin-bottom: 2.5rem;
+    font-size: 2rem;
+    font-family: 'Georgia', serif;
+}
+
+/* Grid layout to show features side-by-side */
+.product-grid {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+}
+
+/* Product Cards */
+.product-card {
+    background-color: #FFFFFF;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(74, 53, 37, 0.1);
+    border-top: 4px solid #6F4E37; /* Brown accent top border */
+    transition: transform 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-5px); /* Gives a elegant lift effect on hover */
+}
+
+.product-card h3 {
+    color: #4A3525;
+    margin-top: 0;
+    margin-bottom: 1rem;
+}
+
+.product-card p {
+    color: #666;
+    font-size: 0.95rem;
+}
+
+/* ==========================================================================
+   About Us Page Wireframe Styles
+   ========================================================================== */
+
+/* Page Wrapper */
+.about-layout {
+    width: 100%;
+}
+
+/* 1. Banner Image styling */
+.about-banner {
+    background-color: #6F4E37; /* Fallback brown */
+    background-image: linear-gradient(rgba(74, 53, 37, 0.6), rgba(74, 53, 37, 0.6)), url('about-us-banner-image.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.banner-text h2 {
+    color: #FDFBF7;
+    font-size: 2.5rem;
+    font-family: 'Georgia', serif;
+}
+
+/* Main Content Center Column */
+.about-container {
+    max-width: 1000px;
+    margin: 2rem auto;
+    padding: 0 1.5rem;
+}
+
+.section-title {
+    text-align: center;
+    color: #4A3525;
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    font-family: 'Georgia', serif;
+}
+
+/* 2. Side-By-Side Split Section Layout */
+.split-section {
+    display: flex;
+    gap: 2.5rem;
+    align-items: center;
+    margin-bottom: 2.5rem;
+}
+
+/* Make both elements take exactly 50% width */
+.split-image-box, .split-text-box {
+    flex: 1;
+}
+
+.about-side-img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover; /* Keeps image looking clean, not squished */
+    border-radius: 8px;
+    background-color: #E6D5C3; /* Placeholder color before image path loads */
+}
+
+.split-text-box h3, .row-section h3 {
+    color: #4A3525;
+    font-family: 'Georgia', serif;
+    margin-top: 0;
+}
+
+/* 3 & 4. Wide Row Sections (Our Mission & Why Choose Us) */
+.row-section {
+    background-color: #FFFFFF; /* Clean white card layout */
+    padding: 2rem;
+    margin-bottom: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(74, 53, 37, 0.05);
+    border-left: 5px solid #6F4E37; /* Clean accent bar on the left */
+}
+
+/* Responsive design for tablets and mobile devices */
+@media (max-width: 768px) {
+    .split-section {
+        flex-direction: column; /* Stack vertically if the browser window gets too narrow */
+        gap: 1.5rem;
+    }
+}
+
+/* ==========================================================================
+   Menu Page Layout Styles
+   ========================================================================== */
+
+.menu-layout {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 3rem 1.5rem;
+}
+
+.menu-heading {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.menu-heading h2 {
+    color: #4A3525;
+    font-size: 2.5rem;
+    font-family: 'Georgia', serif;
+    margin-bottom: 0.5rem;
+}
+
+.menu-heading p {
+    color: #6F4E37;
+    font-style: italic;
+    font-size: 1.1rem;
+}
+
+/* Flexbox/Grid container to hold categories side-by-side */
+.menu-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+    gap: 3rem;
+}
+
+.menu-category {
+    background-color: #FFFFFF;
+    padding: 2.5rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(74, 53, 37, 0.05);
+    border-top: 5px solid #4A3525;
+}
+
+.menu-category h3 {
+    color: #4A3525;
+    font-family: 'Georgia', serif;
+    font-size: 1.6rem;
+    border-bottom: 2px dashed #E6D5C3;
+    padding-bottom: 0.5rem;
+    margin-top: 0;
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+/* Individual Item Setup */
+.menu-item {
+    margin-bottom: 1.5rem;
+}
+
+.item-info {
+    display: flex;
+    justify-content: space-between; /* Pushes the name to the left and price to the right */
+    font-weight: bold;
+    font-size: 1.1rem;
+    color: #4A3525;
+}
+
+.item-name {
+    font-family: 'Georgia', serif;
+}
+
+.item-price {
+    color: #6F4E37;
+}
+
+.item-description {
+    margin: 0.25rem 0 0 0;
+    color: #666;
+    font-size: 0.95rem;
+    line-height: 1.4;
+}
+
+/* Adjusts columns smoothly for mobile views */
+@media (max-width: 500px) {
+    .menu-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ==========================================================================
+   Gallery Page Layout Styles
+   ========================================================================== */
+
+.gallery-layout {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 3rem 1.5rem;
+}
+
+.gallery-heading {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.gallery-heading h2 {
+    color: #4A3525;
+    font-size: 2.5rem;
+    font-family: 'Georgia', serif;
+    margin-bottom: 0.5rem;
+}
+
+.gallery-heading p {
+    color: #6F4E37;
+    font-style: italic;
+    font-size: 1.1rem;
+}
+
+/* Smart responsive layout matrix */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+}
+
+/* Individual Item Box */
+.gallery-item {
+    position: relative;
+    overflow: hidden; /* Clips the hover animation within the box */
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(74, 53, 37, 0.1);
+    height: 250px;
+    background-color: #E6D5C3; /* Warm temporary color block before files are loaded */
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Ensures your photography isn't squished or warped */
+    transition: transform 0.5s ease;
+}
+
+/* Zoom effect on the photograph when hovered */
+.gallery-item:hover img {
+    transform: scale(1.1);
+}
+
+/* Text Pop-up Overlay Styling */
+.gallery-caption {
+    position: absolute;
+    bottom: -50px; /* Hidden below the card initially */
+    left: 0;
+    width: 100%;
+    background-color: rgba(74, 53, 37, 0.85); /* Semitransparent Coffee Brown */
+    color: #FDFBF7; /* Cream text */
+    text-align: center;
+    padding: 0.75rem 0;
+    font-family: 'Georgia', serif;
+    font-weight: bold;
+    transition: bottom 0.3s ease;
+}
+
+/* Slides the overlay up smoothly on mouse hover */
+.gallery-item:hover .gallery-caption {
+    bottom: 0;
+}
+
+/* ==========================================================================
+   Contact Page Layout Styles
+   ========================================================================== */
+
+/* Contact Page Banner Container */
+.contact-banner-image {
+    display: flex;
+    justify-content: center; /* Centers the banner image horizontally */
+    align-items: center;
+    width: 100%;
+    margin-bottom: 2rem;
+    clear: both;    /* Pushes the contact form cleanly below it */
+}
+
+/* Make sure the banner image scales nicely */
+.contact-banner-image img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.contact-layout {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 3rem 1.5rem;
+}
+
+.contact-heading {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.contact-heading h2 {
+    color: #4A3525;
+    font-size: 2.5rem;
+    font-family: 'Georgia', serif;
+    margin-bottom: 0.5rem;
+}
+
+.contact-heading p {
+    color: #6F4E37;
+    font-style: italic;
+    font-size: 1.1rem;
+}
+
+/* Two-column structural grid splits info and form evenly */
+.contact-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 3rem;
+}
+
+/* Info Cards Styling */
+.contact-info {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.info-card {
+    background-color: #F5EBE6; /* Soft cream/brown contrast card */
+    padding: 1.5rem;
+    border-radius: 8px;
+    border-left: 5px solid #4A3525;
+}
+
+.info-card h3 {
+    margin-top: 0;
+    margin-bottom: 0.5rem;
+    color: #4A3525;
+    font-family: 'Georgia', serif;
+}
+
+.info-card p {
+    margin: 0;
+    color: #5C4033;
+    line-height: 1.5;
+}
+
+/* Interactive Form Box Styling */
+.contact-form-box {
+    background-color: #FFFFFF;
+    padding: 2.5rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(74, 53, 37, 0.05);
+    border-top: 5px solid #6F4E37;
+}
+
+.contact-form-box h3 {
+    margin-top: 0;
+    margin-bottom: 1.5rem;
+    color: #4A3525;
+    font-family: 'Georgia', serif;
+}
+
+/* Input Spaces Design */
+.form-group {
+    margin-bottom: 1.25rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+    color: #4A3525;
+    font-size: 0.9rem;
+}
+
+.form-group input, .form-group textarea {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #E6D5C3;
+    border-radius: 4px;
+    background-color: #FDFBF7;
+    color: #4A3525;
+    font-family: inherit;
+    box-sizing: border-box;
+}
+
+/* Highlighting field outline with warm brown when clicked */
+.form-group input:focus, .form-group textarea:focus {
+    outline: 2px solid #6F4E37;
+    background-color: #FFFFFF;
+}
+
+/* Elegant Coffee-colored Submit Button */
+.submit-btn {
+    background-color: #4A3525;
+    color: #FDFBF7;
+    padding: 0.75rem 1.5rem;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 1rem;
+    width: 100%;
+    transition: background-color 0.2s ease;
+}
+
+.submit-btn:hover {
+    background-color: #6F4E37; /* Shifts lighter brown on cursor hover */
+}
+
+/* Mobile breakdown styling */
+@media (max-width: 480px) {
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ==========================================================================
+   Updated Contact Details, Social Links, and Map Section
+   ========================================================================== */
+
+/* The Right-Side Info Cards Column Container */
+.contact-info {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+/* Base Styling for each of your individual data blocks */
+.contact-info .info-card {
+    background-color: #F5EBE6; /* Soft warm cream accent background */
+    padding: 1.5rem;
+    border-radius: 8px;
+    border-left: 5px solid #4A3525; /* Coffee brown accent bar */
+    box-shadow: 0 2px 5px rgba(74, 53, 37, 0.05);
+}
+
+.contact-info .info-card h3 {
+    margin-top: 0;
+    margin-bottom: 0.75rem;
+    color: #4A3525;
+    font-family: 'Georgia', serif;
+    font-size: 1.25rem;
+    letter-spacing: 0.5px;
+}
+
+.contact-info .info-card p {
+    margin: 0 0 0.5rem 0;
+    color: #5C4033;
+    line-height: 1.6;
+}
+
+.contact-info .info-card p:last-child {
+    margin-bottom: 0; /* Clears trailing space on the final row */
+}
+
+/* ==========================================================================
+   Social Links Buttons (Font Awesome Styling)
+   ========================================================================== */
+
+.social-links {
+    display: flex;
+    gap: 1.25rem;
+    margin-top: 1rem;
+}
+
+.social-links a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background-color: #4A3525; /* Dark brown round circle background */
+    color: #FDFBF7; /* White/Cream icon color */
+    border-radius: 50%; /* Clean circular shape */
+    text-decoration: none;
+    font-size: 1.1rem;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+/* Interactive zoom and glow hover effect when mouse moves over them */
+.social-links a:hover {
+    background-color: #6F4E37; /* Shifts lighter coffee brown */
+    transform: translateY(-3px); /* Subtle lift animation */
+}
+
+/* ==========================================================================
+   Bottom Map Section
+   ========================================================================== */
+
+.map-section {
+    max-width: 1100px;
+    margin: 4rem auto 0 auto;
+    padding: 0 1.5rem;
+    text-align: center;
+}
+
+.map-section h3 {
+    color: #4A3525;
+    font-family: 'Georgia', serif;
+    font-size: 1.75rem;
+    margin-bottom: 1.5rem;
+    letter-spacing: 1px;
+}
+
+/* The frame container for your upcoming interactive map embed */
+.map-container {
+    background-color: #E6D5C3; /* Warm temporary canvas block */
+    border: 2px dashed #6F4E37;
+    border-radius: 8px;
+    height: 350px; /* Generous view workspace */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #5C4033;
+    font-style: italic;
+}
+
+/* ==========================================================================
+   Homepage Layout Styles (Hero, Welcome, & Features)
+   ========================================================================== */
+
+/* 1. Hero Image Showcase Block */
+.hero-showcase {
+   position: relative; /* Allows the buttom to be layered on top of the image */
+   width: 100%;
+   overflow: hidden;
+}
+
+.hero-img-asset {
+    width: 100%;
+    height: auto;
+    display: block; /*Removes any unwanted white gaps beneath the image */
+}
+
+.hero-overlay {
+    position: absolute;
+    bottom: 10%; /* Places button neatly near the bottom edge of the image */
+    left: 50%;
+    transform: translateX(-50%); /* Centers the button perfectly horizontally */
+    z-index: 10;
+}
+
+/* 2. Welcome Section Text Formatting */
+.welcome-section {
+    max-width: 800px;
+    margin: 4rem auto;
+    text-align: center;
+    padding: 0 1.5rem;
+}
+
+.welcome-section h2 {
+    color: #4A3525;
+    font-family: 'Georgia', serif;
+    font-size: 2.2rem;
+    margin-bottom: 1rem;
+}
+
+.welcome-p {
+    color: #6F4E37;
+    font-size: 1.15rem;
+    line-height: 1.8;
+}
+
+/* 3. Featured Products Grid Matrix */
+.featured-section {
+    max-width: 1100px;
+    margin: 0 auto 5rem auto;
+    padding: 0 1.5rem;
+    text-align: center;
+}
+
+.featured-section h3 {
+    color: #4A3525;
+    font-size: 1.6rem;
+    letter-spacing: 2px;
+    margin-bottom: 2.5rem;
+    position: relative;
+}
+
+.featured-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+}
+
+/* Individual Product Cards */
+.product-card {
+    background-color: #FDFBF7;
+    border: 1px solid #E6D5C3;
+    padding: 2rem 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(74, 53, 37, 0.02);
+    transition: transform 0.2s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+.product-img-box {
+    font-size: 3.5rem; /* Large graphic emojis act as temporary vector displays */
+    background-color: #F5EBE6;
+    width: 90px;
+    height: 90px;
+    margin: 0 auto 1.5rem auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+}
+
+.product-card h4 {
+    color: #4A3525;
+    font-family: 'Georgia', serif;
+    font-size: 1.3rem;
+    margin: 0 0 0.5rem 0;
+}
+
+.product-card p {
+    color: #6F4E37;
+    margin: 0;
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+/* ==========================================================================
+   About Us Page Layout Styles
+   ========================================================================== */
+
+/* Full-width Top Banner Box */
+/* ==========================================
+   ABOUT US PAGE STYLES (MATCHED HEIGHTS)
+   ========================================== */
+
+/* 1. Force the row to use flexbox and align items to stretch to the same height */
+.about-top-row {
+    display: flex;
+    align-items: stretch; /* This forces both columns to equal height */
+    justify-content: space-between;
+    gap: 2rem; /* Adds a nice clean gap between image and text */
+    width: 100%;
+}
+
+/* 2. Adjust the image box container */
+.about-image-box {
+    flex: 1; /* Lets it share space equally */
+    width: 50%; 
+    display: flex; /* Allows the internal image to fill the container height */
+}
+
+/* 3. Make the image take up 100% height of its parent box dynamically */
+.about-img {
+    width: 100%;
+    height: 100%; /* Scales dynamically to match the text box height */
+    object-fit: cover; /* Crops perfectly so it stays proportional */
+    display: block;
+    border-radius: 4px;
+}
+
+/* 4. Ensure your text box matches nicely */
+.about-cafe-text-box {
+    flex: 1; /* Shares space equally with image box */
+    width: 50%;
+    padding: 1.5rem; /* Optional: gives padding inside the text box border if needed */
+}
+
+/* Structural Split Container */
+.about-container {
+    max-width: 1100px;
+    margin: 0 auto 4rem auto;
+    padding: 0 1.5rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+    gap: 3.5rem;
+    align-items: start;
+}
+
+/* Left Side Image Container Design */
+.about-image-placeholder {
+    background-color: #E6D5C3; /* Neutral solid block color */
+    border: 2px dashed #6F4E37;
+    border-radius: 8px;
+    height: 450px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #4A3525;
+    font-family: 'Georgia', serif;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.about-image-placeholder img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+/* Right Side Content Block Formatting */
+.about-content-column .about-heading-box h2 {
+    color: #4A3525;
+    font-family: 'Georgia', serif;
+    font-size: 2.2rem;
+    margin-top: 0;
+    margin-bottom: 2rem;
+    letter-spacing: 1px;
+}
+
+.about-story-card {
+    margin-bottom: 2rem;
+}
+
+.about-story-card h3 {
+    color: #4A3525;
+    font-family: 'Georgia', serif;
+    font-size: 1.4rem;
+    margin: 0 0 0.5rem 0;
+}
+
+.about-story-card p {
+    color: #5C4033;
+    line-height: 1.7;
+    margin: 0;
+    font-size: 1.05rem;
+}
+
+/* ==========================================================================
+   Exact Wireframe Alignment for About Us Page
+   ========================================================================== */
+
+/* Main layout width controller */
+.about-layout {
+    max-width: 1100px;
+    margin: 0 auto 5rem auto;
+    padding: 0 1.5rem;
+}
+
+/* Banner Frame */
+.about-banner {
+    background-color: #6F4E37;
+    background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('about-banner.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    margin-bottom: 2rem;
+}
+
+.about-banner h2 {
+    color: #FDFBF7;
+    font-family: 'Georgia', serif;
+    font-size: 1.5rem;
+    letter-spacing: 2px;
+}
+
+/* Centered ABOUT US Header block */
+.about-main-heading {
+    text-align: center;
+    margin: 2rem 0;
+}
+
+.about-main-heading h2 {
+    display: inline-block;
+    border: 1px solid #4A3525;
+    padding: 0.5rem 3rem;
+    color: #4A3525;
+    font-family: 'Georgia', serif;
+    letter-spacing: 2px;
+}
+
+/* Top Split Grid: Only splits Image and About the Cafe */
+.about-top-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+/* Image Placeholder Box */
+.about-image-box {
+    background-color: #E6D5C3;
+    border: 1px solid #6F4E37;
+    height: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Georgia', serif;
+    font-weight: bold;
+    color: #4A3525;
+}
+
+/* Side Text Box */
+.about-cafe-text-box {
+    background-color: #FDFBF7;
+    border: 1px solid #E6D5C3;
+    padding: 2rem;
+    height: 250px;
+    box-sizing: border-box;
+}
+
+.about-cafe-text-box h3, .full-width-block h3 {
+    color: #4A3525;
+    font-family: 'Georgia', serif;
+    margin-top: 0;
+    margin-bottom: 1rem;
+    letter-spacing: 1px;
+}
+
+.about-cafe-text-box p, .full-width-block p {
+    color: #5C4033;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* Full Width Rows (Mission & Why Choose Us) */
+.full-width-block {
+    background-color: #FDFBF7;
+    border: 1px solid #E6D5C3;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    text-align: center; /* Centers content matching the boxes layout */
+}
+
+/* Mobile wrap fix */
+@media (max-width: 600px) {
+    .about-top-row {
+        grid-template-columns: 1fr;
+    }
+    .about-image-box, .about-cafe-text-box {
+        height: auto;
+        padding: 1.5rem;
+    }
+}
+
+/* ==========================================================================
+   Exact Wireframe Alignment for Menu Page
+   ========================================================================== */
+
+/* Main layout container wrapper */
+.menu-layout {
+    max-width: 1100px;
+    margin: 0 auto 5rem auto;
+    padding: 0 1.5rem;
+}
+
+/* Top Menu Banner Box Frame */
+.menu-board-container {
+    display: flex;
+    justify-content: center; /* Centers the image horizontally */
+    align-items: center;
+    width: 100%;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+    clear: both; /* Completely stops text from floating up beside it */
+}
+
+.menu-board-container img {
+    max-width: 100%; /* Keeps your layout responsive */
+    height: auto; /* Keeps your artwork proportions perfect */
+    display: block;
+}
+
+/* Centered OUR MENU Main Header styling block */
+.menu-main-heading {
+    text-align: center;
+    margin: 2rem 0 3rem 0;
+}
+
+.menu-main-heading h2 {
+    display: inline-block;
+    border: 1px solid #4A3525;
+    padding: 0.5rem 3rem;
+    color: #4A3525;
+    font-family: 'Georgia', serif;
+    letter-spacing: 2px;
+}
+
+/* Full Width Rows For Each Menu Block Section Category */
+.menu-category-block {
+    background-color: #FDFBF7;
+    border: 1px solid #E6D5C3;
+    padding: 2rem;
+    margin-bottom: 2.5rem;
+}
+
+/* Bold Category Separator Heading Row strip */
+.category-header {
+    border-bottom: 2px dashed #E6D5C3;
+    padding-bottom: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.category-header h3 {
+    color: #4A3525;
+    font-family: 'Georgia', serif;
+    font-size: 1.4rem;
+    margin: 0;
+    letter-spacing: 1.5px;
+}
+
+/* Inner Grid: Image and Prices matrix alignment details */
+.menu-items-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 1.5rem;
+}
+
+/* Menu Item Presentation Display Grid layout cards */
+.menu-item-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    padding: 1rem;
+    background-color: rgba(245, 235, 230, 0.4);
+    border-radius: 4px;
+}
+
+.menu-item-img {
+    font-size: 2.2rem;
+    background-color: #F5EBE6;
+    padding: 0.5rem;
+    border-radius: 4px;
+    min-width: 50px;
+    text-align: center;
+}
+
+.menu-item-details {
+    flex-grow: 1;
+}
+
+.menu-item-details h4 {
+    margin: 0 0 0.4rem 0;
+    color: #4A3525;
+    font-family: 'Georgia', serif;
+    font-size: 1.1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.price {
+    color: #6F4E37;
+    font-weight: bold;
+    font-size: 1.05rem;
+}
+
+.menu-item-details p {
+    margin: 0;
+    color: #5C4033;
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+/* Highlighted Combo Block specific rule styling modifier */
+.combo-block {
+    border: 2px solid #6F4E37;
+    background-color: #FAF5F0;
+}
+
+.special-card {
+    background-color: #F5EBE6;
+}
+
+/* ==========================================================================
+   Exact Wireframe Alignment for Contact Page
+   ========================================================================== */
+
+.contact-layout {
+    max-width: 1100px;
+    margin: 0 auto 5rem auto;
+    padding: 0 1.5rem;
+}
+
+/* Centered Header Box */
+.contact-main-heading {
+    text-align: center;
+    margin: 2rem 0 3rem 0;
+}
+
+.contact-main-heading h2 {
+    display: inline-block;
+    border: 1px solid #4A3525;
+    padding: 0.5rem 3rem;
+    color: #4A3525;
+    font-family: 'Georgia', serif;
+    letter-spacing: 2px;
+}
+
+/* Side-by-Side Flex Split Container */
+.contact-split-container {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 4rem;
+    margin-bottom: 4rem;
+}
+
+/* Form Styles */
+.cafe-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.form-group label {
+    color: #4A3525;
+    font-family: 'Georgia', serif;
+    font-weight: bold;
+    font-size: 1.05rem;
+}
+
+.form-group input, .form-group textarea {
+    padding: 0.8rem 1rem;
+    border: 1px solid #E6D5C3;
+    border-radius: 4px;
+    background-color: #FDFBF7;
+    font-family: inherit;
+    font-size: 1rem;
+    color: #4A3525;
+}
+
+.form-group input:focus, .form-group textarea:focus {
+    outline: none;
+    border-color: #6F4E37;
+}
+
+/* Form Button Design */
+.submit-btn {
+    align-self: flex-start;
+    background-color: #4A3525;
+    color: #FDFBF7;
+    border: none;
+    padding: 0.8rem 2.5rem;
+    font-family: 'Georgia', serif;
+    font-size: 1rem;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: background-color 0.2s ease;
+}
+
+.submit-btn:hover {
+    background-color: #6F4E37;
+}
+
+/* Right Side Column Information Design */
+.contact-info-column {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.info-item {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.info-icon {
+    font-size: 1.5rem;
+    color: #6F4E37;
+    min-width: 30px;
+    text-align: center;
+}
+
+.info-item p {
+    margin: 0;
+    color: #5C4033;
+    font-size: 1.1rem;
+    line-height: 1.5;
+}
+
+.hours-text p {
+    margin-bottom: 0.3rem;
+}
+
+/* Social Icon Blocks Styling */
+.follow-us-box {
+    margin-top: 1rem;
+    border-top: 1px solid #E6D5C3;
+    padding-top: 1.5rem;
+}
+
+.follow-us-box h3 {
+    color: #4A3525;
+    font-family: 'Georgia', serif;
+    font-size: 1.2rem;
+    letter-spacing: 1px;
+    margin-bottom: 1.2rem;
+}
+
+.social-icons {
+    display: flex;
+    gap: 1.2rem;
+}
+
+.social-icons a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 45px;
+    height: 45px;
+    background-color: #FDFBF7;
+    border: 1px solid #6F4E37;
+    border-radius: 50%; /* Perfect circles matching layout blueprints */
+    color: #4A3525;
+    font-size: 1.2rem;
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+.social-icons a:hover {
+    background-color: #6F4E37;
+    color: #FDFBF7;
+    transform: translateY(-3px);
+}
+
+/* Map Framing Container Wrapper */
+.map-section {
+    border-top: 1px dashed #6F4E37;
+    padding-top: 3rem;
+    margin-top: 2rem;
+}
+
+.map-heading {
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.map-heading h3 {
+    color: #4A3525;
+    font-family: 'Georgia', serif;
+    font-size: 1.6rem;
+}
+
+.map-container {
+    border: 1px solid #4A3525;
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+/* Component Switch Responsiveness */
+@media (max-width: 768px) {
+    .contact-split-container {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+    }
+    .submit-btn {
+        width: 100%;
+    }
+}
+
+.contact-hero-banner {
+    width: 100%;
+    max-width: 1200px; /* Adjust this to match your website's maximum wrapper width */
+    margin: 0 auto 30px auto; /* Centers the banner and adds space below it */
+    overflow: hidden;
+    border-radius: 8px; /* Optional: gives your banner nice smooth rounded corners */
+}
+
+.banner-img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+}
+
+/* Menu Image Formatting Alignment Control */
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+    margin-bottom: 3rem;
+}
+
+.menu-item-card {
+    display: flex;
+    background-color: #FDFBF7;
+    border: 1px solid #E6D5C3;
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.02);
+}
+
+.menu-image-wrapper {
+    width: 140px;
+    min-width: 140px;
+    height: 140px;
+}
+
+.menu-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Forces image to crop neatly into square bounds without squishing */
+    display: block;
+}
+
+.menu-item-details {
+    padding: 1.2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 100%;
+}
+
+.menu-item-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 0.5rem;
+}
+
+/* Mobile Fallback adjustments */
+@media (max-width: 768px) {
+    .menu-grid {
+        grid-template-columns: 1fr;
+    }
+    .menu-item-card {
+        flex-direction: column;
+    }
+    .menu-image-wrapper {
+        width: 100%;
+        height: 200px;
+    }
+}
+
+/* ==========================================================================
+   Menu Board Photo Placement
+   ========================================================================== */
+
+.menu-board-container {
+    display: flex; /* Activates flexbox centering tools */
+    justify-content: center;/* Centers the image inside this container */
+    align-items: center;
+    width: 100%; /* Forces container to take up full available width */
+    max-width: 900px;       
+    margin: 2rem auto 4rem auto; /* Generous space at the bottom to push text down */
+    padding: 0 1rem;
+    box-sizing: border-box;
+    
+    /* THE FIXES TO FORCE TEXT BELOW: */
+    clear: both; /* Breaks past any elements floating on the sides */
+    float: none; /* Forces block layout behavior */
+}
+
+.menu-board-img {
+    max-width: 100%; /* Keeps image from spilling out */
+    height: auto;           
+    display: block; /* Removes inline text behavior */
+    border-radius: 8px;     
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15); 
+    border: 1px solid #E6D5C3;
+}
+
+/* ==========================================
+   ABOUT US PAGE STYLES (MATCHED HEIGHTS)
+   ========================================== */
+
+/* 1. Force the row to use flexbox and align items to stretch to the same height */
+.about-top-row {
+    display: flex;
+    align-items: stretch; /* This forces both columns to equal height */
+    justify-content: space-between;
+    gap: 2rem; /* Adds a nice clean gap between image and text */
+    width: 100%;
+}
+
+/* 2. Adjust the image box container */
+.about-image-box {
+    flex: 1; /* Lets it share space equally */
+    width: 50%; 
+    display: flex; /* Allows the internal image to fill the container height */
+}
+
+/* 3. Make the image take up 100% height of its parent box dynamically */
+.about-img {
+    width: 100%;
+    height: 100%; /* Scales dynamically to match the text box height */
+    object-fit: cover; /* Crops perfectly so it stays proportional */
+    display: block;
+    border-radius: 4px;
+}
+
+/* 4. Ensure your text box matches nicely */
+.about-cafe-text-box {
+    flex: 1; /* Shares space equally with image box */
+    width: 50%;
+    padding: 1.5rem; /* Optional: gives padding inside the text box border if needed */
+}
+
+/* ==========================================
+   ABOUT US BANNER ELEMENT FIX
+   ========================================== */
+.about-banner {
+    width: 100%;
+    max-width: 1100px; /* Matches your lower section content width perfectly! */
+    margin: 0 auto 3rem auto; /* Centers the banner container on the page */
+    padding: 0;
+    overflow: hidden; /* Prevents any weird image corners spilling out */
+    border-radius: 4px; /* Gives it those nice clean, soft edges */
+}
+
+.about-banner img {
+    width: 100%; /* Forces the image file to match the 1100px box width */
+    height: auto; /* Keeps the perfect aspect ratio so it doesn't stretch */
+    display: block; /* Removes extra blank white space underneath the image */
+}
